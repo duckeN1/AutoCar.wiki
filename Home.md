@@ -1,0 +1,43 @@
+# PROJEKTNE SPECIFIKACIJE
+- Projekt smo si zadali za vse ljudi, ki so udeleženci prometa, da bi jim izboljšali kakovost vožnje.
+- Rešitev nam predstavlja | samostojno zaviranje v sili (objekt pred nami) | avtonomna prilagoditev hitrosti | ohranjanje vozila v voznem pasu
+## Funkcionalne zahteve
+### Programski jezik
+- Python 3.7.12
+### Knjižnice
+- h5py                         3.6.0
+- ipykernel                    4.6.1
+- ipython                      5.5.0
+- ipython-genutils             0.2.0        4.5.1
+- jupyter-client               7.1.2
+- jupyter-core                 4.10.0
+- jupyterlab-pygments          0.2.2
+- keras                        2.8.0
+- Keras-Applications           1.0.8
+- Keras-Preprocessing          1.1.2
+- keyboard                     0.13.5
+- Markdown                     3.3.7
+- matplotlib                   3.5.2
+- numpy                        1.21.6
+- opencv-python                4.5.5.64
+- pandas                       1.3.5
+- Pillow                       9.1.0
+- pip                          22.1.1
+- pygame                       2.1.2
+- pyparsing                    3.0.8
+- scipy                        1.7.3
+- sympy                        1.10.1
+- tensorboard                  1.15.0
+- tensorboard-data-server      0.6.1
+- tensorboard-plugin-wit       1.8.1
+- tensorflow                   1.15.2
+- tensorflow-estimator         1.15.1
+- tensorflow-gpu               2.8.0
+- tensorflow-io-gcs-filesystem 0.25.0
+- termcolor                    1.1.0
+- tf-estimator-nightly         2.8.0.dev2021122109
+- thop                         0.0.31.post2005241907
+- tinycss2                     1.1.1
+- torch                        1.11.0
+- torchaudio                   0.11.0
+- torchvision                  0.12.0
