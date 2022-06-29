@@ -1,4 +1,3 @@
-# PROJEKTNE SPECIFIKACIJE
 - Projekt smo si zadali za vse ljudi, ki so udeleženci prometa, da bi jim izboljšali kakovost vožnje.
 - Rešitev nam predstavlja | samostojno zaviranje v sili (objekt pred nami) | avtonomna prilagoditev hitrosti | ohranjanje vozila v voznem pasu
 ## Funkcionalne zahteve
